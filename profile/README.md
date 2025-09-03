@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-small.jpg" width="80" 
+  <img src="../assets/logo-small.jpg" width="80" 
        style="border-radius:50%; border:1px solid white; vertical-align:middle;" />
   &nbsp;&nbsp;&nbsp;
   <span style="font-size:28px; font-weight:bold; vertical-align:middle;">
@@ -36,7 +36,7 @@ We warmly welcome contributions from the community!
 Whether it’s fixing bugs, improving documentation, or suggesting new features — every contribution makes Karna Forge stronger.  
 
 If you’d like to get started:  
-1. Check out our [Contributing Guidelines](CONTRIBUTING.md)  
+1. Check out our [Contributing Guidelines](../CONTRIBUTING.md)  
 2. Look through open issues or propose a new one  
 3. Submit a pull request 🚀  
 
